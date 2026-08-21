@@ -1,0 +1,6 @@
+"Befrage" die zwei möglichen Zeuginnen, indem du die richtige Zeile von der Straße liest, in der sie wohnen:
+
+	head -n 173 strassen/Mattapan_Street | tail -n 1
+
+Das gibt dir genau Zeile 173 der Mattapan Street, weil zuerst die ersten 173 Zeilen genommen werden, und
+davon dann die letzte Zeile.

@@ -1,0 +1,3 @@
+Benutze grep, um in der Datei tatort nach den Spuren zu suchen:
+
+	grep "TATSPUR" tatort

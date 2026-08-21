@@ -1,0 +1,11 @@
+Um zu sehen, wer Mitglied in mehreren verschiedenen Gruppen war, kannst du ihre Mitgliederlisten zu einer zusammenfassen und darin suchen.
+
+	cat Fitness_Galaxy AAA United_MileagePlus | grep "Max Mustermann"
+
+Wenn du nur die Anzahl der Treffer sehen willst, kannst du die Option -c von grep benutzen (das c muss klein geschrieben sein):
+
+	cat Fitness_Galaxy AAA United_MileagePlus | grep -c "Max Mustermann"
+
+Oder du leitest das Ergebnis an 'wc -l' weiter:
+
+	cat Fitness_Galaxy AAA United_MileagePlus | grep "Max Mustermann" | wc -l

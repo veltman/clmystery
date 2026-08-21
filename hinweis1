@@ -1,0 +1,5 @@
+Schau dir mit dem Befehl 'head' an, was in einer Datei steht:
+
+  head -n 20 personen
+
+Das zeigt dir die ersten 20 Zeilen der Datei 'personen'.

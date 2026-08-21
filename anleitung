@@ -1,0 +1,41 @@
+.OOOOOOOOOOOOOOO @@                                   @@ OOOOOOOOOOOOOOOO.
+OOOOOOOOOOOOOOOO @@                                    @@ OOOOOOOOOOOOOOOO
+OOOOOOOOOO'''''' @@                                    @@ ```````OOOOOOOOO
+OOOOO'' aaa@@@@@@@@@@@@@@@@@@@@"""                   """""""""@@aaaa `OOOO
+OOOOO,""""@@@@@@@@@@@@@@""""                                     a@"" OOOA
+OOOOOOOOOoooooo,                                            |OOoooooOOOOOS
+OOOOOOOOOOOOOOOOo,                                          |OOOOOOOOOOOOC
+OOOOOOOOOOOOOOOOOO                                         ,|OOOOOOOOOOOOI
+OOOOOOOOOOOOOOOOOO @          DIE                          |OOOOOOOOOOOOOI
+OOOOOOOOOOOOOOOOO'@           KOMMANDO-                    OOOOOOOOOOOOOOb
+OOOOOOOOOOOOOOO'a'            ZEILEN-                      |OOOOOOOOOOOOOy
+OOOOOOOOOOOOOO''              MORDE                        aa`OOOOOOOOOOOP
+OOOOOOOOOOOOOOb,..                                          `@aa``OOOOOOOh
+OOOOOOOOOOOOOOOOOOo                                           `@@@aa OOOOo
+OOOOOOOOOOOOOOOOOOO|                                             @@@ OOOOe
+OOOOOOOOOOOOOOOOOOO@                               aaaaaaa       @@',OOOOn
+OOOOOOOOOOOOOOOOOOO@                        aaa@@@@@@@@""        @@ OOOOOi
+OOOOOOOOOO~~ aaaaaa"a                 aaa@@@@@@@@@@""            @@ OOOOOx
+OOOOOO aaaa@"""""""" ""            @@@@@@@@@@@@""               @@@|`OOOO'
+OOOOOOOo`@@a                  aa@@  @@@@@@@""         a@        @@@@ OOOO9
+OOOOOOO'  `@@a               @@a@@   @@""           a@@   a     |@@@ OOOO3
+`OOOO'       `@    aa@@       aaa"""          @a        a@     a@@@',OOOO'
+
+
+In Terminal City ist ein Mord geschehen, und das TCPD braucht deine Hilfe.
+
+Um herauszufinden, wer es war, gehe in das Unterverzeichnis 'fall' und arbeite von dort aus weiter.
+
+Sammle zuerst alle Spuren am Tatort (die Datei 'tatort').
+
+Die Officers am Tatort waren sehr gründlich und haben ALLES in ihren Berichten notiert.
+
+Zum Glück hat der Sergeant alles durchgesehen und die echten Spuren mit dem Wort "TATSPUR" in Großbuchstaben markiert.
+
+Falls du nicht weiterkommst, öffne eine der Hinweis-Dateien (auf der Kommandozeile mit 'cat hinweis1', 'cat hinweis2' usw.).
+
+Um deine Antwort zu überprüfen oder die Lösung herauszufinden, öffne die Datei 'loesung' (auf der Kommandozeile mit 'cat loesung').
+
+Um zu lernen, wie man die Kommandozeile benutzt, öffne spickzettel.md oder spickzettel.pdf (auf der Kommandozeile kannst du dazu 'nano spickzettel.md' eintippen).
+
+Benutze keinen Texteditor, um Dateien anzusehen, außer für diese Anleitung, den Spickzettel und die Hinweis-Dateien.

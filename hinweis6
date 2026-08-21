@@ -1,0 +1,9 @@
+Um ein passendes Kennzeichen oder ein passendes Auto zu finden, kannst du grep auf die Datei 'fahrzeuge' anwenden:
+
+	grep "Honda" fahrzeuge
+
+	grep "Blau" fahrzeuge
+
+	grep "L337" fahrzeuge
+
+Das bringt uns nichts Brauchbares - warum nicht? Probier 'head' auf der Datei aus, um ihren Aufbau zu untersuchen.

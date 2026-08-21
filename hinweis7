@@ -1,0 +1,6 @@
+Um wirklich Informationen über Fahrzeuge zu bekommen, die zu unserer Beschreibung passen könnten,
+brauchen wir mehrere Zeilen RUND UM jeden Treffer. Dafür können wir die Optionen -A, -B oder -C von grep benutzen:
+
+	grep -A 5 "L337" fall/fahrzeuge
+
+Das findet Kennzeichen, die "L337" enthalten, und zeigt uns für jeden Treffer die fünf Zeilen DANACH.

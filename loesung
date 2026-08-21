@@ -1,0 +1,21 @@
+Deine Antwort überprüfen unter Mac/Linux:
+
+  Kopiere den folgenden Befehl, ersetze Max Mustermann durch den Namen des Verdächtigen, den du überprüfen willst, und führe ihn im Hauptverzeichnis von clmystery aus:
+
+  echo "Max Mustermann" | $(command -v md5 || command -v md5sum) | grep -qif /dev/stdin kodiert && echo RICHTIG\! GUTE ARBEIT, DETEKTIV. || echo LEIDER FALSCH, VERSUCH ES NOCHMAL.
+
+Deine Antwort überprüfen unter Windows:
+
+  Kopiere den folgenden Befehl, ersetze Max Mustermann durch den Namen des Verdächtigen, den du überprüfen willst, und führe ihn im Hauptverzeichnis von clmystery aus:
+
+  echo "Max Mustermann" | $(command -v md5 || command -v md5sum)
+
+  Das gibt dir einen langen Code aus Zahlen und Buchstaben. Kopiere den folgenden Befehl, ersetze Mein Code durch den Code, den du bekommen hast, und führe ihn aus:
+
+  grep -qi "Mein Code" kodiert && echo RICHTIG\! GUTE ARBEIT, DETEKTIV. || echo LEIDER FALSCH, VERSUCH ES NOCHMAL.
+
+Die Lösung anzeigen:
+
+  Um aufzugeben und die richtige Antwort zu sehen, kopiere den folgenden Befehl und führe ihn im Hauptverzeichnis von clmystery aus:
+
+  echo " " && sed -n '/Z/p' kodiert | tail -n 6 | cut -c 8,22,23,41 && echo " "

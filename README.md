@@ -1,4 +1,4 @@
-The Command Line Murders
+Die Kommandozeilen-Morde
 ========================
 
 	.OOOOOOOOOOOOOOO @@                                   @@ OOOOOOOOOOOOOOOO.
@@ -9,10 +9,10 @@ The Command Line Murders
 	OOOOOOOOOoooooo,                                            |OOoooooOOOOOS
 	OOOOOOOOOOOOOOOOo,                                          |OOOOOOOOOOOOC
 	OOOOOOOOOOOOOOOOOO                                         ,|OOOOOOOOOOOOI
-	OOOOOOOOOOOOOOOOOO @          THE                          |OOOOOOOOOOOOOI
-	OOOOOOOOOOOOOOOOO'@           COMMAND                      OOOOOOOOOOOOOOb
-	OOOOOOOOOOOOOOO'a'            LINE                         |OOOOOOOOOOOOOy
-	OOOOOOOOOOOOOO''              MURDERS                      aa`OOOOOOOOOOOP
+	OOOOOOOOOOOOOOOOOO @          DIE                          |OOOOOOOOOOOOOI
+	OOOOOOOOOOOOOOOOO'@           KOMMANDO-                    OOOOOOOOOOOOOOb
+	OOOOOOOOOOOOOOO'a'            ZEILEN-                      |OOOOOOOOOOOOOy
+	OOOOOOOOOOOOOO''              MORDE                        aa`OOOOOOOOOOOP
 	OOOOOOOOOOOOOOb,..                                          `@aa``OOOOOOOh
 	OOOOOOOOOOOOOOOOOOo                                           `@@@aa OOOOo
 	OOOOOOOOOOOOOOOOOOO|                                             @@@ OOOOe
@@ -25,27 +25,37 @@ The Command Line Murders
 	`OOOO'       `@    aa@@       aaa"""          @a        a@     a@@@',OOOO'
 
 
-There's been a murder in Terminal City, and TCPD needs your help.
+In Terminal City ist ein Mord geschehen, und das TCPD braucht deine Hilfe.
 
-To figure out whodunit, you need access to a command line.
+Um herauszufinden, wer es war, brauchst du Zugang zu einer Kommandozeile.
 
-Once you're ready, clone this repo, or [download it as a zip file](https://github.com/veltman/clmystery/archive/master.zip).
+Sobald du bereit bist, klone dieses Repository, oder [lade es als ZIP-Datei herunter](https://github.com/redbasecap/clmystery_german/archive/refs/heads/master.zip).
 
-Open a Terminal, go to the location of the files, and start by reading the file 'instructions'.
+Öffne ein Terminal, gehe in das Verzeichnis mit den Dateien, und lies zuerst die Datei 'anleitung'.
 
-One way you can do this is with the command:
+Eine Möglichkeit dafür ist der Befehl:
 
-	cat instructions
+	cat anleitung
 
-(`cat` is a command that will print the contents of the file called `instructions` for you to read.)
+(`cat` ist ein Befehl, der den Inhalt der Datei 'anleitung' zum Lesen ausgibt.)
 
-To get started on how to use the command line, open cheatsheet.md or cheatsheet.pdf (from the command line, you can type 'nano cheatsheet.md').
+Um zu lernen, wie man die Kommandozeile benutzt, öffne spickzettel.md oder spickzettel.pdf (auf der Kommandozeile kannst du dazu 'nano spickzettel.md' eintippen).
 
-Don't use a text editor to view any files except these instructions, the cheatsheet, and hints.
+Benutze keinen Texteditor, um Dateien anzusehen, außer für 'anleitung', den Spickzettel und die Hinweis-Dateien.
+
+### Über diese Version
+
+Dies ist eine vollständige deutsche Übersetzung von "The Command Line Murders" (clmystery) von Noah Veltman. Alle Texte, Hinweise und Beschreibungen wurden ins Deutsche übertragen; Namen, Adressen, Kennzeichen und andere Falldaten wurden unverändert übernommen, damit die Kommandozeilen-Rätsel weiterhin genau wie im Original funktionieren.
+
+Original-Repository (Englisch): [github.com/veltman/clmystery](https://github.com/veltman/clmystery)
+
+Der "Rauschen"-Text in `fall/tatort` und in den meisten Befragungs-Dateien stammt aus *Alice's Abenteuer im Wunderland*, der gemeinfreien deutschen Übersetzung von Antonie Zimmermann (1869), bezogen über [Project Gutenberg (eBook #19778)](https://www.gutenberg.org/ebooks/19778).
 
 ### Credits
 
-By Noah Veltman  
-Projects: [noahveltman.com](http://noahveltman.com)  
-GitHub: [veltman](https://github.com/veltman)  
-Twitter: [@veltman](https://twitter.com/veltman)  
+Original von Noah Veltman
+Projects: [noahveltman.com](http://noahveltman.com)
+GitHub: [veltman](https://github.com/veltman)
+Twitter: [@veltman](https://twitter.com/veltman)
+
+Deutsche Übersetzung: [redbasecap](https://github.com/redbasecap)

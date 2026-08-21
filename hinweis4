@@ -1,0 +1,5 @@
+Um die Adressen aller Annabels zu finden, benutze die Datei 'personen':
+
+	grep "Annabel" personen
+
+Beachte, dass sich nicht alle Ergebnisse lohnen, um sie zu untersuchen. Denk daran, was wir über Annabel wissen.
